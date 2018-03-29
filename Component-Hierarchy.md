@@ -7,12 +7,15 @@ This will be the Component Hierarchy with Wireframes
   + Main
   + Footer
 
-# SessionFormContainer
-  + SessionForm
+# Session Form
+  + SessionFormContainer
+   + SessionForm
 
 # Profile
-  + UserProfileContainer
-  + UserAnswersContainer
+  + UserProfileContainer/UserProfileIndex
+  + UserAnswersContainer/UserAnswersContainerIndex
+  + UserBasicInfoContainer/UserBasicContainerIndex
+  + UserShowContainer/UserShow
 
 # Dashboard
  + UserPictureIndexContainer
@@ -23,3 +26,7 @@ This will be the Component Hierarchy with Wireframes
    + OpinionsIndexItem
  + FooterPictureContainer
    + FooterPictureIndexItem
+
+# UsersSearch
+  + UserSearchIndexContainer/UserSearchIndex
+   + UserSearchIndexItem
