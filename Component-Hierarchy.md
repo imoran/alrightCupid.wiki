@@ -3,8 +3,9 @@ This will be the Component Hierarchy with Wireframes
 # General
 
 # App
+  + NavBar
   + Header
-  + Main
+  + MainPage
   + Footer
 
 # Session Form
@@ -12,21 +13,23 @@ This will be the Component Hierarchy with Wireframes
    + SessionForm
 
 # Profile
-  + UserProfileContainer/UserProfileIndex
-  + UserAnswersContainer/UserAnswersContainerIndex
-  + UserBasicInfoContainer/UserBasicContainerIndex
-  + UserShowContainer/UserShow
+  + UserProfileContainer
+    + UserProfileIndex
+  + UserAnswersIndexContainer
+    + UserAnswersIndexItem
+  + UserBasicInfoIndexContainer
 
 # Dashboard
- + UserPictureIndexContainer
-   + UserPictureIndexItem
+ + MatchIndexContainer
+   + MatchIndexItem
  + SnapshotsIndexContainer
    + SnapshotsIndexItem
+ + QuestionsIndexContainer
+   + QuestionIndexItem
  + OpinionsIndexContainer
    + OpinionsIndexItem
- + FooterPictureContainer
-   + FooterPictureIndexItem
 
 # UsersSearch
-  + UserSearchIndexContainer/UserSearchIndex
-   + UserSearchIndexItem
+  + UserSearchIndexContainer
+    + UserSearchIndex
+      + UserSearchIndexItem
