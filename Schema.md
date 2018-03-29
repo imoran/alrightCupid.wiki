@@ -25,6 +25,7 @@
 | column name        | data type     | details                  |
 | ------------       |:-------------:| -----------------------: |
 | id                 | integer       | not null, primary key    |
+| user_id            | integer       | not null                 |
 | category           | string        | not null                 |
 | title              | string        | not null                 |
 | body               | string        | not null                 |
