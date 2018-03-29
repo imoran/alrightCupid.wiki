@@ -16,6 +16,7 @@
 | id                 | integer       | not null, primary key    |
 | name               | string        | not null                 |
 | location           | string        | not null                 |
+| image_url          | string        | not null, indexed        |        
 | age                | integer       | not null                 |
 | match_percentage   | string        | null true                |
 
@@ -25,7 +26,7 @@
 | column name        | data type     | details                  |
 | ------------       |:-------------:| -----------------------: |
 | id                 | integer       | not null, primary key    |
-| user_id            | integer       | not null                 |
+| user_id            | integer       | not null, indexed        |
 | category           | string        | not null                 |
 | title              | string        | not null                 |
 | body               | string        | not null                 |
@@ -36,7 +37,7 @@
 | column name        | data type     | details                  |
 | ------------       |:-------------:| -----------------------: |
 | id                 | integer       | not null, primary key    |
-| user_id            | integer       | not null                 |
+| user_id            | integer       | not null, indexed        |
 | category           | string        | not null                 |
 | title              | string        | not null                 |
 | body               | string        | not null                 |
