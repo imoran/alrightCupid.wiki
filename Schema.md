@@ -20,4 +20,12 @@
 | match_percentage   | string        | null true                |
 
 
+### Questions
+
+| column name        | data type     | details                  |
+| ------------       |:-------------:| -----------------------: |
+| id                 | integer       | not null, primary key    |
+| category           | string        | not null                 |
+| title              | string        | not null                 |
+| body               | string        | not null                 |
 
