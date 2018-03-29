@@ -27,17 +27,17 @@
       11: {
         id: 11,
         username: "Gene",
-        img_url: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg"
+        img_url: "http://coolpic.jpg"
       }
       23: {
         id: 23,
         username: "Steven",
-        img_url: "https://cdn.pixabay.com/photo/2013/11/03/14/56/bird-204842_960_720.jpg"
+        img_url: "http://coolpic.jpg"
       },
       25: {
         id: 25,
         username: "Macie",
-        img_url: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+        img_url: "http://coolpic.jpg"
       }
     }
   },
