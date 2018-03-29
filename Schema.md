@@ -11,3 +11,13 @@
 
 ### User
 
+| column name        | data type     | details                  |
+| ------------       |:-------------:| -----------------------: |
+| id                 | integer       | not null, primary key    |
+| name               | string        | not null                 |
+| location           | string        | not null                 |
+| age                | integer       | not null                 |
+| match_percentage   | string        | null true                |
+
+
+
