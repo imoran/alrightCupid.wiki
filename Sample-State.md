@@ -26,7 +26,7 @@
     users: {
       11: {
         id: 11,
-        username: "Gene",
+        username: "Dallas",
         img_url: "http://coolpic.jpg"
       }
       23: {
@@ -45,7 +45,9 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"]
+    login: ["Incorrect username/password combination"],
+    login: ["Password too short"]
+    login: ["Username taken"]
   },
   session: {
     id: 57,
