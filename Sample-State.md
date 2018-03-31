@@ -26,8 +26,9 @@
     users: {
       11: {
         id: 11,
-        username: "Dallas",
+        username: "Brian",
         img_url: "http://coolpic.jpg"
+
       }
       23: {
         id: 23,
