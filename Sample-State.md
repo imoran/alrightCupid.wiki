@@ -6,43 +6,63 @@
     questions: {
       1: {
         id: 1,
-        body: "Blue or Green?",
-        user_id: 11,
-        response: "Green"
+        category: "Colors",
+        title: "Blue or Green?"
       },
       2: {
         id: 2,
-        body: "Sons of Anarchy or Breaking Bad?",
-        user_id: 25,
-        response: "Sons of Anarchy"
-      },
-      3: {
-        id: 3,
-        body: "iPhone or Android?",
-        user_id: 25,
-        response: "iPhone"
+        category: "TV Shows",
+        title: "Sons of Anarchy or Breaking Bad?"
       }
     },
     users: {
       11: {
         id: 11,
         username: "Brian",
+        location: "San Francisco, CA",
+        age: 24,
         img_url: "http://coolpic.jpg",
+        password_digest: "fef67esghzT&",
+        session_token: "387HDGFUSDYfhsdgf2e",
         description: "I like cats..."
       }
       23: {
         id: 23,
         username: "Steven",
+        location: "El Cerrito, CA"
+        age: 31,
         img_url: "http://coolpic.jpg",
+        password_digest: "HHIUSofetfdsvc826",
+        session_token: "fhsrfggdsTFG8787",
         description: "chill"
       },
-      25: {
-        id: 25,
-        username: "Macie",
-        img_url: "http://coolpic.jpg",
-        description: "Really funny...."
-      }
     }
+  },
+  answer: {
+    1: {
+      id: 1,
+      question_id: 1,
+      title: "Green"
+    },
+    2: {
+      id: 2,
+      question_id: 2,
+      title: "Sons of Anarchy"
+    },
+  },
+  response: {
+    1: {
+      id: 1,
+      question_id: 1,
+      answer_id: 2,
+      user_id: 2
+    },
+    2: {
+      id: 2,
+      question_id: 2,
+      answer_id: 1,
+      user_id: 1
+    },
   },
   ui: {
     loading: true/false
