@@ -1,6 +1,6 @@
 ## alrightCupid Sample State
 
-```js
+```json
 {
   entities: {
     questions: {
