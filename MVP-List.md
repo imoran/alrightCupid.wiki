@@ -8,12 +8,12 @@ ___
 ### Feature 2: Messaging
 ___
 + Can message other users.
-+ Can receive messages from others.
++ Can receive messages from other users.
 + Has visible notification when user receives messages.
 
 ### Feature 3: Personality questions
 ___
-+ User must answer 20 questions to see their potential matches
++ User must answer 20 questions to see their potential matches.
 
 ### Feature 4: Match percentages based on question answers
 ___
