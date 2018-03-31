@@ -1,1 +1,23 @@
-This will be the routes
+## alrightCupid Routes
+
+## Frontend Routes
+
++ /login
++ /signup
++ /home - homepage
++ /profile - current user's profile
++ /users/:userId - user profile
+___
+
+## API Endpoints
+
+# users
+ + GET /api/users - returns the user information for the User Search feature
+ + POST /api/users - sign up
+
+# messages
+
+ + GET /api/messages - returns relevant messages (filtered by data/params)
+ + GET /api/messages/:id - returns a message id
+ + POST /api/messages - creates a new message
+ + DELETE /api/messages/:id - deletes a message thread
