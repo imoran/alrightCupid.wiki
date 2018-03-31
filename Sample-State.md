@@ -6,13 +6,13 @@
     questions: {
       1: {
         id: 1,
-        body: "What's your favotite color?",
+        body: "Blue or Green?",
         user_id: 11,
         response: "Green"
       },
       2: {
         id: 2,
-        body: "Whats your favorite TV show?",
+        body: "Sons of Anarchy or Breaking Bad?",
         user_id: 25,
         response: "Sons of Anarchy"
       },
@@ -27,18 +27,20 @@
       11: {
         id: 11,
         username: "Brian",
-        img_url: "http://coolpic.jpg"
-
+        img_url: "http://coolpic.jpg",
+        description: "I like cats..."
       }
       23: {
         id: 23,
         username: "Steven",
-        img_url: "http://coolpic.jpg"
+        img_url: "http://coolpic.jpg",
+        description: "chill"
       },
       25: {
         id: 25,
         username: "Macie",
-        img_url: "http://coolpic.jpg"
+        img_url: "http://coolpic.jpg",
+        description: "Really funny...."
       }
     }
   },
