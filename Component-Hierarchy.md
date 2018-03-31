@@ -19,7 +19,7 @@ This will be the Component Hierarchy with Wireframes
     + UserAnswersIndexItem
   + UserBasicInfoIndexContainer
 
-# Dashboard
+# Home
  + MatchIndexContainer
    + MatchIndexItem
  + SnapshotsIndexContainer
