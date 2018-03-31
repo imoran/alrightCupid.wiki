@@ -18,6 +18,7 @@ This will be the Component Hierarchy with Wireframes
   + UserAnswersIndexContainer
     + UserAnswersIndexItem
   + UserBasicInfoIndexContainer
+    + UserBasicInfoIndexItem
 
 # Home
  + MatchIndexContainer
