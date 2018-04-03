@@ -14,7 +14,7 @@ ___
 
 # session
 
- + GET /api/session
+ + DELETE /api/session
  + POST /api/session
 
 # users
