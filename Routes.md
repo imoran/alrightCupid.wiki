@@ -7,7 +7,7 @@
 + /home - homepage
 + /profile - current user's profile
 + /users/:userId - user profile
-+ /users/:userId/messages - current user's messages
+
 ___
 
 ## API Endpoints
