@@ -18,3 +18,9 @@ ___
 ### Feature 4: Match percentages based on question answers
 ___
 + Compares current user's answers and generates match percentage for each available user.
+
+### Feature 5: User Auth (Front/Back end)
+
+### Feature 6: Hosting on Heroku
+
+### Feature 7: Production README.md
