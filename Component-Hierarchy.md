@@ -16,19 +16,25 @@ This will be the Component Hierarchy with Wireframes
   + UserProfileContainer
     + UserProfileIndex
   + UserAnswersIndexContainer
-    + UserAnswersIndexItem
+    + UserAnswersIndex
+      + UserAnswersIndexItem
   + UserBasicInfoIndexContainer
-    + UserBasicInfoIndexItem
+    + UserBasicIndex
+      + UserBasicInfoIndexItem
 
 # Home
  + MatchIndexContainer
-   + MatchIndexItem
+   + MatchIndex
+     + MatchIndexItem
  + SnapshotsIndexContainer
-   + SnapshotsIndexItem
+   + SnapshotIndex
+     + SnapshotsIndexItem
  + QuestionsIndexContainer
-   + QuestionIndexItem
+   + QuestionsIndex
+     + QuestionIndexItem
  + OpinionsIndexContainer
-   + OpinionsIndexItem
+   + OpinionsIndex
+     + OpinionsIndexItem
 
 # UsersSearch
   + UserSearchIndexContainer
