@@ -19,7 +19,7 @@ ___
 
 # users
 
- + GET /api/users - returns the user information for the User Search feature
+ + GET /api/users - returns the user information from the "user search" feature
  + POST /api/users - sign up
 
 # messages
