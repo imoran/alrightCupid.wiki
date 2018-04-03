@@ -19,7 +19,8 @@
       11: {
         id: 11,
         username: "Brian",
-        location: "San Francisco, CA",
+        latitude: 40.79,
+        longitude: -100.23,
         age: 24,
         img_url: "http://coolpic.jpg",
         password_digest: "fef67esghzT&",
@@ -30,7 +31,8 @@
       23: {
         id: 23,
         username: "Steven",
-        location: "El Cerrito, CA"
+        latitude: 65.12,
+        latitude: -102.54,
         age: 31,
         img_url: "http://coolpic.jpg",
         password_digest: "HHIUSofetfdsvc826",
