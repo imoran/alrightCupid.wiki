@@ -1,8 +1,8 @@
 ## Home Page
-![home](https://github.com/imoran/alrightCupid/blob/master/home.png)
+![dashboard](https://github.com/imoran/alrightCupid/blob/master/dashboard.png)
 
 ## Profile Page 
-![home](https://github.com/imoran/alrightCupid/blob/master/profile.png)
+![profile](https://github.com/imoran/alrightCupid/blob/master/current_user_profile.png)
 
 ## Match Page 
-![home](https://github.com/imoran/alrightCupid/blob/master/match.png)
+![matches](https://github.com/imoran/alrightCupid/blob/master/matches.png)
