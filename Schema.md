@@ -4,7 +4,8 @@
 | ------------       |:-------------:| -----------------------: |
 | id                 | integer       | not null, primary key    |
 | username           | string        | not null, indexed, unique|
-| location           | string        | not null, indexed, unique|
+| latitude           | float         | not null, indexed        |
+| longitude          | float         | not null, indexed        |
 | age                | integer       | not null                 |
 | image_url          | string        | not null                 |
 | password_digest    | string        | not null                 |
