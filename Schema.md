@@ -47,6 +47,6 @@
 | ------------       |:-------------:| -----------------------: |
 | id                 | integer       | not null, primary key    |
 | question_id        | integer       | not null, indexed        |
-| user_id            | string        | not null                 |  
-| response           | string        | not null                 |  
+| user_id            | integer       | not null                 |  
+| answers_id         | integer       | not null                 |  
 
