@@ -24,7 +24,8 @@
         img_url: "http://coolpic.jpg",
         password_digest: "fef67esghzT&",
         session_token: "387HDGFUSDYfhsdgf2e",
-        description: "I like cats..."
+        description: "I like cats...",
+        percentage: 1
       }
       23: {
         id: 23,
@@ -34,7 +35,8 @@
         img_url: "http://coolpic.jpg",
         password_digest: "HHIUSofetfdsvc826",
         session_token: "fhsrfggdsTFG8787",
-        description: "chill"
+        description: "chill",
+        percentage: 3
       },
     }
   },
@@ -50,27 +52,11 @@
       title: "Sons of Anarchy"
     },
   },
-  response: {
-    1: {
-      id: 1,
-      question_id: 1,
-      answer_id: 2,
-      user_id: 2
-    },
-    2: {
-      id: 2,
-      question_id: 2,
-      answer_id: 1,
-      user_id: 1
-    },
-  },
   ui: {
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    login: ["Password too short"]
-    login: ["Username taken"]
+    login: ["Incorrect username/password combination", "Password too short", "Username taken"]
   },
   session: {
     id: 57,
