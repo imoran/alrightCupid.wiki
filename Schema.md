@@ -20,18 +20,6 @@
 | title              | string        | not null                 |
 
 
-### Messaging
-
-| column name        | data type     | details                  |
-| ------------       |:-------------:| -----------------------: |
-| id                 | integer       | not null, primary key    |
-| sender_id          | integer       | not null, indexed        |
-| receiver_id        | integer       | not null                 |
-| content            | string        | not null                 |
-| timestamp          | integer       | not null                 |
-| read_status        | boolean       | not null, indexed        |     
-
-
 ### Answers
 
 | column name        | data type     | details                  |
