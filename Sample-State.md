@@ -55,7 +55,8 @@
     },
   },
   ui: {
-    loading: true/false
+    filters: {...}
+    modal: 
   },
   errors: {
     *login: ["Incorrect username/password combination", "Password too short", "Username taken"],*
