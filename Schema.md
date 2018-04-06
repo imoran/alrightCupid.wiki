@@ -6,7 +6,10 @@
 | username           | string        | not null, indexed, unique|
 | latitude           | float         | not null, indexed        |
 | longitude          | float         | not null, indexed        |
+| zipcode            | integer       | not null, indexed        |
 | age                | integer       | not null, indexed        |
+| gender             | string        | not null, indexed        |
+| orientation        | string        | not null, indexed        |
 | image_url          | string        | not null                 |
 | password_digest    | string        | not null                 |
 | session_token      | string        | not null, indexed, unique|
