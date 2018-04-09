@@ -32,7 +32,7 @@
 | ------------       |:-------------:| -----------------------: |
 | id                 | integer       | not null, primary key    |
 | question_id        | integer       | not null, indexed        |
-| title              | string        | not null                 |  
+| response           | string        | not null                 |  
   
  
 ### Question_Responses
