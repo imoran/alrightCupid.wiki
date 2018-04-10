@@ -3,10 +3,10 @@ This will be the Component Hierarchy with Wireframes
 # General
 
 # App
-  + NavBar
-  + Header
-  + MainPage
-  + Footer
+  + `NavBar`
+  + `Header`
+  + `MainPage`
+  + `Footer`
 
 # Session Form
   + SessionFormContainer
