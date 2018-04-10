@@ -2,10 +2,10 @@
 
 ## Frontend Routes
 
-+ /login
-+ /signup
-+ /home - homepage
++ / - homepage/sign up/sign in
++ /dashboard
 + /profile - current user's profile
++ /matches - shows current user's matches
 + /users/:userId - user profile
 
 ___
