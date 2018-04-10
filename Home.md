@@ -2,7 +2,7 @@ Welcome to the alrightCupid wiki!
 
 # alrightCupid Proposal
 
-[alrightCupid]() (this link doesn't work yet :P)
+[alrightCupid](https://alrightcupid.herokuapp.com/#/)
 
 + [MVP list](mvp-list)
 + [Schema](schema)
