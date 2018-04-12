@@ -46,3 +46,19 @@
 | user_id            | integer       | not null                 |  
 | answer_id          | integer       | not null                 |  
 
+### Descriptions
+
+| column name        | data type     | details                  |
+| ------------       |:-------------:| -----------------------: |
+| id                 | integer       | not null, primary key    |
+| title              | string        | not null, indexed        |
+
+
+### Description_Responses
+
+| column name        | data type     | details                  |
+| ------------       |:-------------:| -----------------------: |
+| id                 | integer       | not null, primary key    |
+| description_id     | integer       | not null, indexed        |
+| user_id            | integer       | not null, indexed        |
+| response           | text          |                          |
