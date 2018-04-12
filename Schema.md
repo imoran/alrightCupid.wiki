@@ -11,6 +11,8 @@
 | age                | integer       | not null, indexed        |
 | gender             | string        | not null, indexed        |
 | location           | string        | not null                 |
+| city               | string        | not null                 |
+| state              | string        | not null                 |
 | orientation        | string        | not null, indexed        |
 | image_url          | string        | not null                 |
 | password_digest    | string        | not null                 |
@@ -42,5 +44,5 @@
 | id                 | integer       | not null, primary key    |
 | question_id        | integer       | not null, indexed        |
 | user_id            | integer       | not null                 |  
-| answer_id         | integer       | not null                 |  
+| answer_id          | integer       | not null                 |  
 
