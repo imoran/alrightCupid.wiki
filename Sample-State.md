@@ -55,7 +55,7 @@
     },
   },
   ui: {
-    filters: {...}
+    signin:
     modal: 
   },
   errors: {
